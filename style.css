@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  padding: 2px;
+  font-family: Times New Roman;
+  color: #ff8fa3; 
+  background-color: #ffc8dd;
+
+}
+
+.my-work {
+  max-width: 100%; 
+  margin: 0 auto ; 
+  display: grid ; 
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); 
+  gap: 24px; 
+}
+
+.work-card {
+  padding: 1px; 
+  background-color: deeppink; 
+  border-top: 8px solid #ff8fa3; 
+  border-radius: 12px; 
+  
+}
+
+.reflection {
+  margin: 0 ;
+  padding: 2px ;
+  font-family: Times New Roman ; 
+  color: #ff8fa3 ; 
+  background color: #ff8fa3 ; 
+}
